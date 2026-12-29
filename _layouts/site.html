@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.url == "/" %}{{ site.title }}{% else %}{{ page.title }} - {{ site.title }}{% endif %}</title>
+  <meta name="description" content="{{ site.description }}">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400;1,600&display=swap">
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body{% if page.url == "/" %} class="home"{% endif %}>
+  <header class="banner">
+    <nav aria-label="Main">
+      <div class="wrap">
+        <a class="brand" href="{{ '/' | relative_url }}">Sid Kerhalkar</a>
+        <ul>
+          {% for link in site.data.navigation.main %}{% if link.title %}
+          <li><a href="{{ link.url | relative_url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a></li>
+          {% endif %}{% endfor %}
+        </ul>
+      </div>
+    </nav>
+  </header>
+  <div class="wrap columns">
+    <aside>
+      <img src="{{ '/images/web/headshot.jpg' | relative_url }}" alt="Sid in a hard hat at sea" width="200" height="200">
+      {% if page.url == "/" %}<h1>{{ site.author.name }}</h1>{% else %}<p class="name">{{ site.author.name }}</p>{% endif %}
+      <p class="role">Postdoc, Department of Oceanography<br>UH M&#257;noa, Honolulu</p>
+      <ul>
+        <li><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></li>
+        <li><a href="{{ site.author.googlescholar }}">Google Scholar</a></li>
+        <li><a href="{{ site.author.orcid }}">ORCID</a></li>
+        <li><a href="{{ site.author.researchgate }}">ResearchGate</a></li>
+        <li><a href="https://github.com/{{ site.author.github }}">GitHub</a></li>
+        <li><a href="{{ site.author.linkedin }}">LinkedIn</a></li>
+      </ul>
+    </aside>
+    <main>
+      {% unless page.url == "/" %}<h1>{{ page.title }}</h1>{% endunless %}
+      {{ content }}
+    </main>
+  </div>
+</body>
+</html>

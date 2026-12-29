@@ -1,7 +1,7 @@
 ---
-title: "Talks and Presentations"
+layout: site
+title: "Talks and presentations"
 permalink: /talks/
-author_profile: true
 ---
 
 ## Invited Talks
