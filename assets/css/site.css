@@ -19,9 +19,9 @@ li { margin-bottom:8px; }
 body.home .banner { height:280px; }
 .banner nav { background:rgba(6,26,43,.82); }
 .banner nav .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 24px; padding-top:8px; padding-bottom:8px; }
-.banner a { color:#fff; font-size:13px; line-height:44px; display:inline-block; }
+.banner a { color:#fff; font-size:16px; line-height:44px; display:inline-block; }
 .banner a:hover { color:#cfe6f2; }
-.banner .brand { font-family:Fraunces,serif; text-decoration:none; }
+.banner .brand { font-family:Fraunces,serif; font-size:23px; text-decoration:none; }
 .banner ul { display:flex; flex-wrap:wrap; gap:0 24px; list-style:none; margin:0; padding:0; }
 .banner li { margin:0; }
 .banner a[aria-current] { text-decoration-thickness:3px; }
