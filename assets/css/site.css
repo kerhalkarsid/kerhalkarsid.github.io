@@ -97,3 +97,7 @@ figcaption { margin-top:8px; font-size:14px; line-height:1.5; color:var(--soft);
   aside ul { grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:0 16px; margin-top:8px; }
   main { flex-basis:100%; }
 }
+
+/* Header photo credit */
+.banner { position:relative; }
+.banner .credit { position:absolute; right:10px; bottom:6px; margin:0; padding:1px 8px; border-radius:4px; background:rgba(6,26,43,.6); color:#fff; font-size:12px; line-height:1.6; }
