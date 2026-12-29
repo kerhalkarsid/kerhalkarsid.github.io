@@ -1,0 +1,15 @@
+{% case include.name %}
+{% when "air" %}{% assign c = "#a84a14" %}
+{% when "meso" %}{% assign c = "#10637a" %}
+{% else %}{% assign c = "#0d466b" %}
+{% endcase %}
+<svg class="icon" width="{{ include.size | default: 22 }}" height="{{ include.size | default: 22 }}" viewBox="0 0 24 24" stroke="{{ c }}" aria-hidden="true">
+{% case include.name %}
+{% when "air" %}<path d="M3 8c3-3 6-3 9 0s6 3 9 0M3 14c3-3 6-3 9 0s6 3 9 0M3 20c3-3 6-3 9 0s6 3 9 0"/>
+{% when "meso" %}<path d="M12 12c0-1 1.5-1 1.5.5S12 15 10.5 14 9 10.5 11 9.5s5.5 0 5.5 4-4 6-7 5-5.5-5-4-9 5-6 9-5 6 4 6 6"/>
+{% when "cyclone" %}<circle cx="12" cy="12" r="4.3"/><path d="M7.7 12C7.7 6.5 12 3 19 3M16.3 12c0 5.5-4.3 9-11.3 9"/>
+{% when "buoy" %}<path d="M12 3v5M9 8h6l2 8H7zM3 19c3-2 6-2 9 0s6 2 9 0"/><circle cx="12" cy="3" r="1"/>
+{% when "model" %}<path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM4 7.5l8 4.5 8-4.5M12 12v9"/>
+{% when "satellite" %}<path d="M9 11l4-4 4 4-4 4zM5 7l3-3 3 3-3 3zM15 17l3-3 3 3-3 3zM3 14a7 7 0 0 0 7 7M3 18a3 3 0 0 0 3 3"/>
+{% endcase %}
+</svg>

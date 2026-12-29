@@ -1,0 +1,4 @@
+<div class="tags">
+{% assign list = include.themes | split: "," %}
+{% for t in list %}<span>{% include site/icon.html name=t size=20 %}{% case t %}{% when "air" %}Air-sea interaction{% when "meso" %}(Sub)mesoscale processes{% when "cyclone" %}Cyclone response{% endcase %}</span>{% endfor %}
+</div>

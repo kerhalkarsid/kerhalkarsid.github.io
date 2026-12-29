@@ -1,25 +1,18 @@
-# main links links
+# Top menu
 main:
+  - title: "About"
+    url: /about/
   - title: "Research"
     url: /research/
-
   - title: "Publications"
     url: /publications/
-
   - title: "Talks"
-    url: /talks/    
-        
-  - title: "Fieldwork Experience"
+    url: /talks/
+  - title: "Fieldwork"
     url: /fieldwork/
-  
   - title: "Mentorship"
     url: /mentorship/
-    
   - title: "CV"
     url: /cv/
-    
-  - title: "Video Gallery"
+  - title: "Videos"
     url: /video/
-    
-  - #title: "Guide"
-    #url: /markdown/

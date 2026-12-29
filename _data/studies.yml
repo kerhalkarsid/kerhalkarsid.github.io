@@ -1,0 +1,13 @@
+# The three rows under "Research" on the home page
+- title: "Waves, air-sea fluxes and ocean mixing"
+  anchor: waves
+  summary: "How swell and wind–wave misalignment change momentum flux and mixing."
+  themes: "air,meso"
+- title: "Salinity stratification and lateral gradients"
+  anchor: salinity
+  summary: "How salinity stratification drives sharp lateral differences in surface warming."
+  themes: "air,meso"
+- title: "Cyclone cold wake recovery"
+  anchor: cyclone
+  summary: "How submesoscale processes sped up the recovery of Cyclone Biparjoy’s cold wake."
+  themes: "cyclone,meso,air"
