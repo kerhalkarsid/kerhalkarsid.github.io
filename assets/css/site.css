@@ -15,8 +15,8 @@ li { margin-bottom:8px; }
 .wrap { max-width:1080px; margin:0 auto; padding:0 32px; }
 
 /* Wave banner and menu */
-.banner { height:200px; background:#2e5a78 url(/images/web/header-waves.jpg) center 62% / cover; }
-body.home .banner { height:280px; }
+html { background:#2e5a78; }
+body::before { content:""; position:fixed; inset:0; z-index:-1; background:url(/images/web/background-waves.jpg) center / cover no-repeat; }
 .banner nav { background:rgba(6,26,43,.82); }
 .banner nav .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 24px; padding-top:8px; padding-bottom:8px; }
 .banner a { color:#fff; font-size:16px; line-height:44px; display:inline-block; }
@@ -87,8 +87,6 @@ figcaption { margin-top:8px; font-size:14px; line-height:1.5; color:var(--soft);
 /* Phones: compact profile block so the page content comes sooner */
 @media (max-width:700px) {
   .wrap { padding:0 20px; }
-  .banner { height:auto; min-height:180px; }
-  body.home .banner { height:auto; min-height:220px; }
   .columns { gap:24px; padding-top:24px; }
   aside { flex:1 1 100%; max-width:none; display:grid; grid-template-columns:88px 1fr; column-gap:16px; align-items:center; }
   aside img { width:88px; height:88px; grid-row:span 2; }
@@ -98,6 +96,7 @@ figcaption { margin-top:8px; font-size:14px; line-height:1.5; color:var(--soft);
   main { flex-basis:100%; }
 }
 
-/* Header photo credit */
-.banner { position:relative; }
-.banner .credit { position:absolute; right:10px; bottom:6px; margin:0; padding:1px 8px; border-radius:4px; background:rgba(6,26,43,.6); color:#fff; font-size:12px; line-height:1.6; }
+/* Page content sits on a solid panel over the wave photo */
+body { background:transparent; }
+.columns { background:var(--paper); border-radius:14px; margin-top:110px; margin-bottom:40px; padding-bottom:32px; }
+@media (max-width:700px) { .columns { margin-top:60px; margin-bottom:20px; } }
